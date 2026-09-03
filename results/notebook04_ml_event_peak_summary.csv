@@ -1,0 +1,3 @@
+model,n_events,mean_peak_error,mean_abs_peak_error,median_abs_peak_error,mean_timing_error_days,median_timing_error_days
+linear_regression,75,-5.74405176703217,5.778314917514152,4.6292686495835245,-0.32,0.0
+random_forest,75,-3.729766601165445,4.295433709697148,3.745609737989346,-0.29333333333333333,0.0

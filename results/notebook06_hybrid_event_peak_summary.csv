@@ -1,0 +1,3 @@
+model,n_events,mean_peak_error,mean_abs_peak_error,median_abs_peak_error,mean_timing_error_days,median_timing_error_days
+conceptual_model2,75,-6.1987944318949815,6.1987944318949815,5.3253276130869285,-0.52,0.0
+hybrid_model2_residual_rf,75,-2.994854834037646,3.766544347881053,3.128064748033964,-0.22666666666666666,0.0

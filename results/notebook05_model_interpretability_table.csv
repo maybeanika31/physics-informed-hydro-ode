@@ -1,0 +1,7 @@
+model,explicit_storage,explicit_ET,explicit_water_balance,uses_previous_observed_Q,uses_meteorological_forcing,interpretability_note
+mean_train_flow,No,No,No,No,No,Simple mean-flow benchmark; not process-based.
+persistence_q_tminus1,No,No,No,Yes,No,Strong one-day-ahead benchmark because streamflow is autocorrelated.
+conceptual_model1,Yes,Yes,Yes,No,Yes,"Physically interpretable storage model, but weak for high-flow magnitude."
+conceptual_model2,Yes,Yes,Yes,No,Yes,Adds wetness-dependent quickflow; modestly improves extremes.
+linear_regression,No,No,No,No,Yes,Transparent statistical baseline but no physical state variables.
+random_forest,No,No,No,No,Yes,"Best meteorological ML baseline so far, but not water-balance constrained."

@@ -1,0 +1,2 @@
+model,model_family,RMSE,MAE,NSE,mean_pred,mean_obs,max_pred,max_obs,hits,misses,false_alarms,correct_negatives,observed_high_flow_days,modeled_high_flow_days,recall,precision,false_alarm_ratio
+hybrid_model2_residual_rf,hybrid_residual_correction,1.8066545213889293,0.8938071375914658,0.6082744338219372,2.2391350368999703,2.2277824715324086,18.187683858823522,27.169955072435148,153,174,52,4734,327,205,0.46788990825688076,0.7463414634146341,0.25365853658536586

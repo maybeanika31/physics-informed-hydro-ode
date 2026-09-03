@@ -1,0 +1,27 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store
+
+# Environments
+.env
+.venv/
+hydro-piml/
+
+# Large/raw data
+data/raw/
+*.zip
+*.tar.gz
+*.nc
+*.hdf
+*.h5
+
+# Temporary files
+*.tmp
+notebooks/00_environment_test.ipynb
+*.html
